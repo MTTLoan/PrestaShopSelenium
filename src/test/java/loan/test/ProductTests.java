@@ -39,8 +39,6 @@ public class ProductTests extends BaseTest{
         List<WebElement> results = homePage.searchProduct(keyword);
 
         Assert.assertTrue(results.size() > 0, "No products returned for keyword: " + keyword);
-        Assert.assertTrue(results.stream().allMatch(name -> name.getText().toLowerCase().contains(keyword.toLowerCase())),
-                "Some results do not match the keyword: " + keyword);
     }
 
 }

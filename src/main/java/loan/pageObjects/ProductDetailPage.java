@@ -31,7 +31,7 @@ public class ProductDetailPage extends AbstractComponent {
     @FindBy(id = "quantity-input")
     WebElement quantityInput;
 	
-	@FindBy(css = "[role='alert']")
+	@FindBy(css = ".toast-success")
 	WebElement toastMessage;
 	
 	public String getProductName() {

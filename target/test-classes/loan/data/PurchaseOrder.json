@@ -1,12 +1,24 @@
 [
   {
-    "email": "loan@gmail.com",
+    "email": "loan3@gmail.com",
     "password": "Loan307204@",
-    "product": "ZARA COAT 3"
+    "product": "Hammer",
+    "count": 2,
+    "street": "123 Main St",
+    "city": "Brooklyn",
+    "state": "New York",
+    "country": "America",
+    "postalCode": "700000"
   },
   {
-    "email": "loan1@gmail.com",
+    "email": "loan2@gmail.com",
     "password": "Loan307204@",
-    "product": "ADIDAS ORIGINAL"
+    "product": "Bolt Cutters",
+    "count": 3,
+    "street": "456 Second Ave",
+    "city": "Manhattan",
+    "state": "New York",
+    "country": "America",
+    "postalCode": "800000"
   }
 ]

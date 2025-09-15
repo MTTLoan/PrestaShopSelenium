@@ -4,12 +4,12 @@
 	<listeners>
 		<listener class-name = "loan.testComponents.Listeners" />
 	</listeners>
-  <test thread-count="5" name="Test">
+  <test parallel = "classes" thread-count="5" name="Test">
     <classes>
       <class name="loan.test.LoginTests"/>
       <class name="loan.test.CartTests"/>
       <class name="loan.test.ProductTests"/>
-      
+      <class name="loan.test.OrderTests"/>
     </classes>
   </test> 
 </suite> 

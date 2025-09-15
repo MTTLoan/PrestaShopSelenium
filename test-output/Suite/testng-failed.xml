@@ -4,23 +4,26 @@
   <listeners>
     <listener class-name="loan.testComponents.Listeners"/>
   </listeners>
-  <test thread-count="5" name="Test(failed)">
+  <test thread-count="5" parallel="classes" name="Test(failed)">
     <classes>
       <class name="loan.test.CartTests">
         <methods>
           <include name="RemoveProductFromCart"/>
           <include name="lauchApplication"/>
-          <include name="AddProductToCart"/>
-          <include name="tearDown"/>
         </methods>
       </class> <!-- loan.test.CartTests -->
       <class name="loan.test.ProductTests">
         <methods>
           <include name="ProductSearchKeywordMatch"/>
           <include name="lauchApplication"/>
-          <include name="tearDown"/>
         </methods>
       </class> <!-- loan.test.ProductTests -->
+      <class name="loan.test.LoginTests">
+        <methods>
+          <include name="lauchApplication"/>
+          <include name="LoginSuccess"/>
+        </methods>
+      </class> <!-- loan.test.LoginTests -->
     </classes>
   </test> <!-- Test(failed) -->
 </suite> <!-- Failed suite [Suite] -->

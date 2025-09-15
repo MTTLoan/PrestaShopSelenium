@@ -1,29 +1,89 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<testng-results ignored="0" total="2" passed="2" failed="0" skipped="0">
+<testng-results ignored="0" total="4" passed="4" failed="0" skipped="0">
   <reporter-output>
   </reporter-output>
-  <suite started-at="2025-09-13T14:35:34 ICT" name="Default suite" finished-at="2025-09-13T14:36:50 ICT" duration-ms="75986">
+  <suite started-at="2025-09-15T14:53:55 ICT" name="Purchase" finished-at="2025-09-15T14:54:50 ICT" duration-ms="54101">
     <groups>
     </groups>
-    <test started-at="2025-09-13T14:35:34 ICT" name="Default test" finished-at="2025-09-13T14:36:50 ICT" duration-ms="75986">
-      <class name="loan.test.OrderTest">
-        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTest@43bc63a3]" started-at="2025-09-13T14:35:34 ICT" name="lauchApplication" finished-at="2025-09-13T14:35:55 ICT" duration-ms="20953" status="PASS">
+    <test started-at="2025-09-15T14:53:55 ICT" name="Test" finished-at="2025-09-15T14:54:50 ICT" duration-ms="54101">
+      <class name="loan.test.OrderTests">
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:53:56 ICT" name="lauchApplication" finished-at="2025-09-15T14:53:59 ICT" duration-ms="2895" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lauchApplication -->
-        <test-method signature="AddProductToCart()[pri:0, instance:loan.test.OrderTest@43bc63a3]" started-at="2025-09-13T14:35:55 ICT" name="AddProductToCart" finished-at="2025-09-13T14:36:33 ICT" duration-ms="37994" status="PASS">
+        <test-method signature="AddProductToCart(java.util.HashMap)[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:53:59 ICT" name="AddProductToCart" data-provider="getData" finished-at="2025-09-15T14:54:14 ICT" duration-ms="15561" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=America, password=Loan307204@, product=Hammer, city=Brooklyn, street=123 Main St, postalCode=700000, count=2, state=New York, email=loan1@gmail.com}]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- AddProductToCart -->
-        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTest@43bc63a3]" started-at="2025-09-13T14:36:33 ICT" name="lauchApplication" finished-at="2025-09-13T14:36:45 ICT" duration-ms="11582" status="PASS">
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:14 ICT" name="tearDown" finished-at="2025-09-15T14:54:14 ICT" duration-ms="144" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:14 ICT" name="lauchApplication" finished-at="2025-09-15T14:54:16 ICT" duration-ms="2189" status="PASS">
           <reporter-output>
           </reporter-output>
         </test-method> <!-- lauchApplication -->
-        <test-method signature="VerifyOrderInHistory()[pri:0, instance:loan.test.OrderTest@43bc63a3]" started-at="2025-09-13T14:36:45 ICT" name="VerifyOrderInHistory" finished-at="2025-09-13T14:36:50 ICT" depends-on-methods="loan.test.OrderTest.AddProductToCart" duration-ms="5421" status="PASS">
+        <test-method signature="AddProductToCart(java.util.HashMap)[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:16 ICT" name="AddProductToCart" data-provider="getData" finished-at="2025-09-15T14:54:30 ICT" duration-ms="13912" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=America, password=Loan307204@, product=Pliers, city=Manhattan, street=456 Second Ave, postalCode=800000, count=3, state=New York, email=loan2@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- AddProductToCart -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:30 ICT" name="tearDown" finished-at="2025-09-15T14:54:30 ICT" duration-ms="153" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:30 ICT" name="lauchApplication" finished-at="2025-09-15T14:54:35 ICT" duration-ms="4030" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchApplication -->
+        <test-method signature="VerifyOrderInHistory(java.util.HashMap)[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:35 ICT" name="VerifyOrderInHistory" data-provider="getData" finished-at="2025-09-15T14:54:42 ICT" depends-on-methods="loan.test.OrderTests.AddProductToCart" duration-ms="7020" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=America, password=Loan307204@, product=Hammer, city=Brooklyn, street=123 Main St, postalCode=700000, count=2, state=New York, email=loan1@gmail.com}]]>
+              </value>
+            </param>
+          </params>
           <reporter-output>
           </reporter-output>
         </test-method> <!-- VerifyOrderInHistory -->
-      </class> <!-- loan.test.OrderTest -->
-    </test> <!-- Default test -->
-  </suite> <!-- Default suite -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:42 ICT" name="tearDown" finished-at="2025-09-15T14:54:42 ICT" duration-ms="193" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+        <test-method is-config="true" signature="lauchApplication()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:42 ICT" name="lauchApplication" finished-at="2025-09-15T14:54:44 ICT" duration-ms="2223" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- lauchApplication -->
+        <test-method signature="VerifyOrderInHistory(java.util.HashMap)[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:44 ICT" name="VerifyOrderInHistory" data-provider="getData" finished-at="2025-09-15T14:54:49 ICT" depends-on-methods="loan.test.OrderTests.AddProductToCart" duration-ms="5367" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[{country=America, password=Loan307204@, product=Pliers, city=Manhattan, street=456 Second Ave, postalCode=800000, count=3, state=New York, email=loan2@gmail.com}]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- VerifyOrderInHistory -->
+        <test-method is-config="true" signature="tearDown()[pri:0, instance:loan.test.OrderTests@6cc4cdb9]" started-at="2025-09-15T14:54:49 ICT" name="tearDown" finished-at="2025-09-15T14:54:50 ICT" duration-ms="221" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDown -->
+      </class> <!-- loan.test.OrderTests -->
+    </test> <!-- Test -->
+  </suite> <!-- Purchase -->
 </testng-results>

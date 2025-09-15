@@ -3,12 +3,13 @@
 <suite name="Failed suite [Default suite]" guice-stage="DEVELOPMENT">
   <test thread-count="5" name="Default test(failed)">
     <classes>
-      <class name="loan.test.OrderTest">
+      <class name="loan.test.OrderTests">
         <methods>
-          <include name="VerifyOrderInHistory"/>
           <include name="lauchApplication"/>
+          <include name="AddProductToCart" invocation-numbers="0"/>
+          <include name="tearDown"/>
         </methods>
-      </class> <!-- loan.test.OrderTest -->
+      </class> <!-- loan.test.OrderTests -->
     </classes>
   </test> <!-- Default test(failed) -->
 </suite> <!-- Failed suite [Default suite] -->

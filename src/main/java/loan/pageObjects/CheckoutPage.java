@@ -56,6 +56,7 @@ public class CheckoutPage extends AbstractComponent {
         state.sendKeys(stateInput);
         country.sendKeys(countryInput);
         postalCode.sendKeys(postalCodeInput);
+        waitForWebElementToClickable(placeOrderBtn);
         placeOrderBtn.click();
     }
 

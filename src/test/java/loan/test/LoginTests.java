@@ -16,21 +16,21 @@ public class LoginTests extends BaseTest{
                 "Không vào trang Account. Thực tế: " + header);
 	}
 	
-	@Test
+	@Test(groups = {"ErrorHandling"})
 	public void LoginErrorWithEmailNull() {
 		loginPage.loginApplication("", "Loan307204@");
 		String emailErrorMessage = loginPage.getEmailErrorMessage();
 		Assert.assertEquals(emailErrorMessage, "Email is required");
 	}
 	
-	@Test
+	@Test(groups = {"ErrorHandling"})
 	public void LoginErrorWithPasswordNull() {
 		loginPage.loginApplication("loannnn@gmail.com", "");
 		String passwordErrorMessage = loginPage.getPasswordErrorMessage();
 		Assert.assertEquals(passwordErrorMessage, "Password is required");
 	}
 	
-	@Test
+	@Test(groups = {"ErrorHandling"})
 	public void LoginIncorrect() {
 		loginPage.loginApplication("loannnn@gmail.com", "Loan307204@");
 		String passwordErrorMessage = loginPage.getLoginErrorMessage();
